@@ -1,0 +1,112 @@
+:root {
+  color-scheme: dark;
+  --page: #0c1411;
+  --panel: #15231c;
+  --line: #31493d;
+  --ink: #f2f8f3;
+  --muted: #bdcec4;
+  --accent: #a8edbd;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0 auto;
+  width: min(100% - 2.5rem, 61rem);
+  background: var(--page);
+  color: var(--ink);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.masthead, footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem 1.5rem;
+  padding: 1.4rem 0;
+}
+
+.masthead { border-bottom: 1px solid var(--line); }
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .7rem;
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.mark {
+  display: grid;
+  width: 2.3rem;
+  height: 2.3rem;
+  place-items: center;
+  border: 1px solid #74ad87;
+  border-radius: .45rem;
+  color: var(--accent);
+  font-size: .9rem;
+  letter-spacing: .04em;
+}
+
+main { padding: clamp(2.2rem, 7vw, 6rem) 0 3.5rem; }
+
+.hero, .content {
+  padding: clamp(1.35rem, 5vw, 3rem);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: .8rem;
+}
+
+.hero { border-top: .2rem solid var(--accent); }
+.content { margin-top: 1rem; }
+.policy { max-width: 46rem; }
+
+h1, h2 { line-height: 1.15; }
+
+h1 {
+  font-size: clamp(2rem, 7vw, 4.6rem);
+  letter-spacing: -.055em;
+  margin: 0;
+}
+
+h2 {
+  margin: 0;
+  font-size: clamp(1.35rem, 4vw, 1.8rem);
+  letter-spacing: -.02em;
+}
+
+.policy h2 { margin-top: 2rem; }
+
+p {
+  max-width: 65ch;
+  color: var(--muted);
+  margin: .85rem 0 0;
+}
+
+.lede { color: var(--ink); font-size: clamp(1.1rem, 3vw, 1.45rem); }
+
+a {
+  color: var(--accent);
+  text-underline-offset: .22em;
+}
+
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: .3rem; }
+
+.button {
+  display: inline-block;
+  margin-top: 1.3rem;
+  border: 1px solid #74ad87;
+  border-radius: .45rem;
+  padding: .45rem .85rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.button:hover { background: #203b2c; }
+
+footer { border-top: 1px solid var(--line); color: var(--muted); }
+.links { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; }
